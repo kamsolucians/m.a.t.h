@@ -1,0 +1,54 @@
+{
+  "app": {
+    "title": "Man Around The House",
+    "new_request": "New Request",
+    "dashboard": "Dashboard"
+  },
+  "status": {
+    "pending": "Pending",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "critical": "Critical"
+  },
+  "request": {
+    "id": "ID",
+    "location": "Location",
+    "technician": "Technician",
+    "unassigned": "Unassigned",
+    "assign": "Assign",
+    "created": "Created",
+    "description": "Description",
+    "images": "Images",
+    "videos": "Videos",
+    "requestor": "Requestor",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "preferred_time": "Preferred Time",
+    "title_label": "Title",
+    "priority_label": "Priority",
+    "upload_media": "Upload Images/Videos",
+    "scheduling": "Scheduling",
+    "proposed_time": "Proposed Time",
+    "time_confirmed": "Time Confirmed",
+    "time_pending": "Confirmation Pending",
+    "progress": "Progress",
+    "sign_off": "Sign Off",
+    "completion_notes": "Completion Notes",
+    "signed_off": "Signed Off by Client"
+  },
+  "actions": {
+    "view_details": "View Details",
+    "cancel": "Cancel",
+    "save": "Save",
+    "submit": "Submit Request",
+    "propose_time": "Propose New Time",
+    "confirm_time": "Confirm Time",
+    "sign_off": "Sign Off & Complete"
+  }
+}

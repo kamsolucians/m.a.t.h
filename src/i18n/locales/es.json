@@ -1,0 +1,54 @@
+{
+  "app": {
+    "title": "Man Around The House",
+    "new_request": "Nueva Solicitud",
+    "dashboard": "Tablero"
+  },
+  "status": {
+    "pending": "Pendiente",
+    "in_progress": "En Progreso",
+    "completed": "Completado",
+    "cancelled": "Cancelado"
+  },
+  "priority": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "critical": "Crítica"
+  },
+  "request": {
+    "id": "ID",
+    "location": "Ubicación",
+    "technician": "Técnico",
+    "unassigned": "Sin asignar",
+    "assign": "Asignar",
+    "created": "Creado",
+    "description": "Descripción",
+    "images": "Imágenes",
+    "videos": "Videos",
+    "requestor": "Solicitante",
+    "phone": "Número de Teléfono",
+    "email": "Correo Electrónico",
+    "preferred_time": "Hora Preferida",
+    "title_label": "Título",
+    "priority_label": "Prioridad",
+    "upload_media": "Subir Imágenes/Videos",
+    "scheduling": "Programación",
+    "proposed_time": "Hora Propuesta",
+    "time_confirmed": "Hora Confirmada",
+    "time_pending": "Confirmación Pendiente",
+    "progress": "Progreso",
+    "sign_off": "Firmar",
+    "completion_notes": "Notas de Finalización",
+    "signed_off": "Firmado por el Cliente"
+  },
+  "actions": {
+    "view_details": "Ver Detalles",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "submit": "Enviar Solicitud",
+    "propose_time": "Proponer Nueva Hora",
+    "confirm_time": "Confirmar Hora",
+    "sign_off": "Firmar y Completar"
+  }
+}
